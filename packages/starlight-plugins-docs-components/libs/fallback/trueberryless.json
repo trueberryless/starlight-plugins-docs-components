@@ -1,0 +1,117 @@
+{
+  "plugins": [
+    {
+      "name": "Starlight View Modes",
+      "description": "Add view mode capabilities to your documentation website.",
+      "url": "https://starlight-view-modes.netlify.app/"
+    },
+    {
+      "name": "Starlight Cooler Credit",
+      "description": "Add a nice credit to Starlight or Astro at the bottom of Table of Contents.",
+      "url": "https://starlight-cooler-credit.netlify.app/"
+    },
+    {
+      "name": "Starlight Latest Version",
+      "description": "Show the latest released version of your package in your documentation.",
+      "url": "https://starlight-latest-version.netlify.app/"
+    },
+    {
+      "name": "Starlight Sidebar Swipe",
+      "description": "Make sidebar swipeable on mobile devices like Discord Mobile.",
+      "url": "https://starlight-sidebar-swipe.netlify.app/"
+    },
+    {
+      "name": "Starlight Group Pages",
+      "description": "Insert new routes or append content to index pages in every folder so that users can get an overview.",
+      "url": "https://starlight-group-pages.netlify.app/"
+    },
+    {
+      "name": "Starlight Compass",
+      "description": "Review your documentation with typed AI decisions.",
+      "url": "https://starlight-compass.netlify.app/"
+    },
+    {
+      "name": "Starlight Recipes",
+      "description": "Create a recipe website with Starlight.",
+      "url": "https://starlight-recipes.netlify.app/"
+    }
+  ],
+  "components": [
+    {
+      "name": "Starlight Sidebar Topics Dropdown",
+      "description": "Dropdown topic list for the Starlight Sidebar Topics plugin.",
+      "url": "https://starlight-sidebar-topics-dropdown.netlify.app/"
+    },
+    {
+      "name": "Starlight Save File Component",
+      "description": "Quickly display a link to some download asset on your Starlight site.",
+      "url": "https://starlight-save-file-component.netlify.app/"
+    },
+    {
+      "name": "Astro Contributors",
+      "description": "Display a list of all contributors to your project.",
+      "url": "https://astro-contributors.netlify.app/"
+    },
+    {
+      "name": "Starlight Plugins Docs Components",
+      "description": "Opinionated Starlight components used in the documentation of these plugins.",
+      "url": "https://starlight-plugins-docs-components.netlify.app/"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Starlight Plugin Translations",
+      "description": "View the translation status of Starlight plugins which add UI translation strings.",
+      "url": "https://starlight-plugin-translations.netlify.app/"
+    },
+    {
+      "name": "Starlight Changelog",
+      "description": "View all releases of the @astrojs/starlight package on one beautiful website.",
+      "url": "https://starlight-changelog.netlify.app/"
+    }
+  ],
+  "themes": [
+    {
+      "name": "Starlight Theme Next.js",
+      "description": "Starlight theme inspired by the Next.js docs.",
+      "url": "https://starlight-theme-next.netlify.app/"
+    },
+    {
+      "name": "Starlight Theme Rosé Pine",
+      "description": "Soho vibes for Starlight.",
+      "url": "https://starlight-theme-rose-pine.netlify.app/"
+    }
+  ],
+  "blog-posts": [
+    {
+      "name": "Progress Indicator",
+      "description": "Learn how to create a horizontal progress indicator for your Starlight site.",
+      "url": "https://desired-state.leaflet.pub/3mpvd3fc4ss23"
+    },
+    {
+      "name": "Sidebar Whitespaces",
+      "description": "How small changes can make a big difference when it comes to whitespaces, font sizes, weights, and colours in your Starlight sidebar.",
+      "url": "https://desired-state.leaflet.pub/3mpvca73jyk2x"
+    },
+    {
+      "name": "Autogenerate Whole Sidebar",
+      "description": "Learn two Starlight techniques to autogenerate large sidebars while keeping clean URLs and labels.",
+      "url": "https://desired-state.leaflet.pub/3mpvilyrxoc2f"
+    },
+    {
+      "name": "Topics: Dropdown and List together",
+      "description": "Learn how to combine a desktop list and mobile dropdown for your Starlight sidebar topics.",
+      "url": "https://desired-state.leaflet.pub/3mpvcsbo2tk2x"
+    },
+    {
+      "name": "Customize Table of Contents \"Overview\" Title",
+      "description": "Learn how you can customize the first heading in the right sidebar of every Starlight page globally and individually.",
+      "url": "https://desired-state.leaflet.pub/3mpvjajgyo22v"
+    },
+    {
+      "name": "Add Additional Content to the Table of Contents",
+      "description": "Learn how to append credits, ads or other info to the headings in your Starlight table of contents.",
+      "url": "https://desired-state.leaflet.pub/3mpvkbvkhtc2u"
+    }
+  ]
+}

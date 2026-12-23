@@ -1,5 +1,7 @@
 import type { MarkdownHeading } from "astro";
 
+import hideooFallback from "./fallback/hideoo.json";
+import trueberrylessFallback from "./fallback/trueberryless.json";
 import { toCapitalCase } from "./text";
 
 export const trueberrylessResourcesUrl =
@@ -7,6 +9,16 @@ export const trueberrylessResourcesUrl =
 
 export const hideooResourcesUrl =
   "https://gist.githubusercontent.com/HiDeoo/3882c01c3618180c9a834b8d06a9e7c5/raw";
+
+const FETCH_ATTEMPTS = 2;
+const FETCH_TIMEOUT_MS = 10_000;
+
+const fallbackResources = new Map<string, Resources>([
+  [trueberrylessResourcesUrl, trueberrylessFallback],
+  [hideooResourcesUrl, hideooFallback],
+]);
+
+const resourcesCache = new Map<string, Promise<Resources>>();
 
 export async function getResourceTypes(
   resourcesUrl: string = trueberrylessResourcesUrl
@@ -57,13 +69,45 @@ export function resolveResourceHeadings(
   }));
 }
 
-async function fetchResources(resourcesUrl: string): Promise<Resources> {
-  try {
-    const response = await fetch(resourcesUrl);
-    return (await response.json()) as Resources;
-  } catch (error) {
-    throw new Error("Failed to fetch resources.", { cause: error });
+function fetchResources(resourcesUrl: string): Promise<Resources> {
+  let resources = resourcesCache.get(resourcesUrl);
+
+  if (!resources) {
+    resources = fetchResourcesWithFallback(resourcesUrl);
+    resourcesCache.set(resourcesUrl, resources);
   }
+
+  return resources;
+}
+
+async function fetchResourcesWithFallback(
+  resourcesUrl: string
+): Promise<Resources> {
+  let lastError: unknown;
+
+  for (let attempt = 0; attempt < FETCH_ATTEMPTS; attempt++) {
+    try {
+      const response = await fetch(resourcesUrl, {
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      });
+      if (!response.ok) {
+        throw new Error(`Unexpected response status ${response.status}.`);
+      }
+
+      return (await response.json()) as Resources;
+    } catch (error) {
+      lastError = error;
+    }
+  }
+
+  const fallback = fallbackResources.get(resourcesUrl);
+
+  console.warn(
+    `[@trueberryless/starlight-plugins-docs-components] Failed to fetch resources from \`${resourcesUrl}\`. Using ${fallback ? "the bundled" : "an empty"} list instead.`,
+    lastError
+  );
+
+  return fallback ?? {};
 }
 
 interface Resource {
