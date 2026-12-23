@@ -1,5 +1,11 @@
 # @trueberryless-org/starlight-plugins-docs-components
 
+## 0.7.3
+
+### Patch Changes
+
+- [#140](https://github.com/trueberryless/starlight-plugins-docs-components/pull/140) [`a321ed3`](https://github.com/trueberryless/starlight-plugins-docs-components/commit/a321ed37c56b471879c1005224e6f3b2a2ad5837) Thanks [@trueberryless](https://github.com/trueberryless)! - Fixes builds failing when the resource lists can't be fetched. The plugin now retries once, then logs a warning and uses a bundled copy of the lists.
+
 ## 0.7.2
 
 ### Patch Changes
