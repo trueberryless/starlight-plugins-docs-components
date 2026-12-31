@@ -1,5 +1,11 @@
 # @trueberryless-org/starlight-plugins-docs-components
 
+## 0.7.4
+
+### Patch Changes
+
+- [#148](https://github.com/trueberryless/starlight-plugins-docs-components/pull/148) [`a308805`](https://github.com/trueberryless/starlight-plugins-docs-components/commit/a308805e6edde9677c021aeb4667e10b8f870f7f) Thanks [@trueberryless](https://github.com/trueberryless)! - Fixes a typo in the hint of configuration errors.
+
 ## 0.7.3
 
 ### Patch Changes
